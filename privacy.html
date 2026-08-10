@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Cunanes Claims</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1c1c1e; }
+  @media (prefers-color-scheme: dark) { body { color: #e5e5e7; background: #111; } a { color: #6ab0ff; } }
+  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; }
+  code { font-size: 90%; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #8883; padding: 8px; text-align: left; vertical-align: top; }
+  .meta { color: #8a8a8e; }
+  .note { background: #8881; border-radius: 8px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>Cunanes Claims</strong> · Effective date: [DATE]</p>
+
+<p class="note"><strong>Before publishing:</strong> fill in the [bracketed] fields (developer name,
+contact email, effective date) and have this reviewed by counsel, especially given the insurance
+context and GDPR/CCPA obligations. Delete this note before going live.</p>
+
+<p>Cunanes Claims ("the app," "we," "us"), provided by [YOUR LEGAL NAME], helps you document
+personal property for insurance inventories by photographing or scanning items and generating
+descriptions and estimated replacement costs. This policy explains what data the app handles and
+with whom it is shared.</p>
+
+<h2>What we collect and process</h2>
+<ul>
+  <li><strong>Photos you capture or select.</strong> When you scan an item, the photo(s) are sent
+    to our processing service and on to our AI provider to identify the item and estimate a
+    replacement cost. Photos are transmitted for this purpose only; <strong>we do not store your
+    photos on our servers.</strong></li>
+  <li><strong>Barcodes you scan.</strong> A scanned barcode is sent to a third-party product
+    database to look up product details, and to our AI provider to help identify the item.</li>
+  <li><strong>Item and claim information you enter.</strong> Names, brands, prices, notes, and the
+    rooms/claims you organize items into. <strong>This is stored locally on your device</strong>
+    (and included in your device's iCloud/Apple backup if you have backups enabled — that backup is
+    managed by Apple, not by us). We do not receive a copy.</li>
+  <li><strong>App integrity data.</strong> To prevent abuse of our service, the app uses Apple's
+    App Attest, which generates a device-specific key; we store the resulting public key identifier
+    and request counters on our infrastructure. This is a per-installation security identifier — not
+    your name, email, or an advertising identifier — and we do not use it to track you across apps
+    or websites.</li>
+  <li><strong>Subscription status.</strong> If you purchase a subscription, Apple processes the
+    payment and gives us a subscription identifier and status so we can provide paid features.
+    <strong>We never receive your payment card or billing details</strong> — those are handled
+    entirely by Apple.</li>
+</ul>
+
+<p><strong>We do not collect:</strong> your name, email address, or account credentials (the app
+has no login); your precise location; your contacts; or any advertising/tracking identifiers. We do
+not use your data for advertising, and we do not sell your data.</p>
+
+<h2>How we use it</h2>
+<ul>
+  <li>To identify items and estimate replacement costs from your photos/barcodes.</li>
+  <li>To provide, secure, and prevent abuse of the service.</li>
+  <li>To provide paid features to subscribers and enforce plan limits.</li>
+</ul>
+
+<h2>Third parties we share data with</h2>
+<p>We share only what's needed for the functions above:</p>
+<table>
+  <tr><th>Provider</th><th>What they receive</th><th>Why</th></tr>
+  <tr><td>Anthropic, PBC (Claude API)</td><td>Item photos and related text</td>
+    <td>AI item identification and price estimation. Per Anthropic's API terms, inputs are not used
+      to train their models and are subject to limited retention.</td></tr>
+  <tr><td>Cloudflare, Inc.</td><td>Requests to our proxy; App Attest device key identifiers</td>
+    <td>Hosts our processing service and stores app-integrity identifiers.</td></tr>
+  <tr><td>UPCitemdb (upcitemdb.com)</td><td>Scanned barcodes</td><td>Product database lookup.</td></tr>
+  <tr><td>Apple</td><td>Purchase/subscription events</td><td>App distribution and subscription billing.</td></tr>
+</table>
+<p>We do not share your locally-stored inventory data (photos, items, claims) with anyone except as
+described for the per-scan processing above.</p>
+
+<h2>Data retention</h2>
+<ul>
+  <li><strong>On your device:</strong> your inventory data and photos remain until you delete them
+    or delete the app.</li>
+  <li><strong>On our servers:</strong> we retain app-integrity identifiers and usage counters for
+    security and plan-limit purposes; we do not retain your photos. Our AI provider's retention is
+    governed by their policy.</li>
+</ul>
+
+<h2>Your choices and rights</h2>
+<ul>
+  <li>The app works fully offline using on-device processing if the cloud service isn't reachable —
+    cloud identification is a convenience, not a requirement.</li>
+  <li>You can delete any item, claim, or the entire app at any time to remove locally-stored data.</li>
+  <li>Depending on where you live (e.g., EEA/UK — GDPR; California — CCPA/CPRA), you may have rights
+    to access, correct, or delete personal data, and to object to certain processing. To make a
+    request, contact us at [SUPPORT EMAIL].</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not directed to children under 13 (or the equivalent age in your jurisdiction) and we
+do not knowingly collect their data.</p>
+
+<h2>Security</h2>
+<p>Data sent to our service is encrypted in transit (HTTPS). Our AI service is accessed through a
+proxy that holds credentials server-side; no API keys are stored in the app. Device attestation is
+used to ensure requests come from genuine installations.</p>
+
+<h2>Changes</h2>
+<p>We may update this policy; material changes will be reflected by the effective date above and,
+where appropriate, noted in the app.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a>.</p>
+
+</body>
+</html>
